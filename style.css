@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.185), rgba(0, 0, 0, 0.596)),url(https://news.dupontregistry.com/wp-content/uploads/2025/03/AW601102_2-scaled.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+}
+.navbar{
+    width: 85%;
+    display: flex;
+    position: relative;
+    padding: 36px 0px;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+}
+.logo{
+    width: 200px;
+    cursor: pointer;
+}
+
+li{
+list-style: none;
+display: inline-block;
+margin: 0 25px;
+position: relative;
+}
+
+li a{
+text-decoration: none;
+color:#FFF;
+text-transform: uppercase;
+Font-size: 28px;
+}
+
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #FFF;
+}
+.content h1{
+    font-size: 60px;
+    word-spacing: 25px;
+}
+.content p{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 20px;
+}
+button{
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #FFF;
+    border: 1px solid #FFF;
+    cursor: pointer;
+    transition: all .5s;
+    width: 100px;
+}
+button:hover{
+    border-color: aqua;
+    color: aqua;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    transform: scale(1.1);
+    transition: all .5s;
+}
+li:hover{
+    transform: scale(1.05);
+    transition: all .5s;
+
+}
+li a:hover{
+    color: aqua;
+}
+
+
+
+
+/* ============================================================= */
+/* 2-qism */
+
+
+.card-section{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1GO5Nb.img?w=1920&h=1080&m=4&q=100);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+}
+.card{
+    margin-left: 90px;
+    margin-top: 200px   ;
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://avatars.mds.yandex.net/get-autoru-vos/15041766/1b0c1f4f4154afce325e19a5cea7c43b/1200x900);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+    transition: all .5s;
+}
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all .5s;
+    display: block;
+    color: transparent;
+    
+}
+.card h1{
+    text-align: center;
+    color: transparent;
+    transition: all .5s;
+}
+
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://z4car.com/wp-content/uploads/2019/05/rolls-royce-wraith-eagle-viii-3.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+}
+.card:hover .card-text p{
+    color: #fff;
+    transition: all .3s;
+    display: block;
+}
+.card:hover h1{
+    display: block;
+    color: #fff;
+    transition: all .5s;
+}
+.card:hover .card-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all .5s;
+}
+
+
+.card2{
+    margin-left: 90px;
+    margin-top: 200px   ;
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://avatars.mds.yandex.net/get-autoru-vos/1629149/2141042165f5f9a52cb25625c9f2039d/1200x900);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+    transition: all .5s;
+}
+
+.card2-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card2-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all .5s;
+    display: block;
+    color: transparent;
+    
+}
+.card2 h1{
+    text-align: center;
+    color: transparent;
+    transition: all .5s;
+}
+
+.card2-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card2:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://z4car.com/wp-content/uploads/2019/05/rolls-royce-wraith-eagle-viii-3.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+}
+.card2:hover .card2-text p{
+    color: #fff;
+    transition: all .3s;
+    display: block;
+}
+.card2:hover h1{
+    display: block;
+    color: #fff;
+    transition: all .5s;
+}
+.card2:hover .card2-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all .5s;
+}
+
+
+
+.card3{
+    margin-left: 90px;
+    margin-top: 200px   ;
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://i.ytimg.com/vi/zKHZg01cUWM/maxresdefault.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+    transition: all .5s;
+}
+
+.card3-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card3-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all .5s;
+    display: block;
+    color: transparent;
+    
+}
+.card3 h1{
+    text-align: center;
+    color: transparent;
+    transition: all .5s;
+}
+
+.card3-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card3:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://z4car.com/wp-content/uploads/2019/05/rolls-royce-wraith-eagle-viii-3.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+}
+.card3:hover .card3-text p{
+    color: #fff;
+    transition: all .3s;
+    display: block;
+}
+.card3:hover h1{
+    display: block;
+    color: #fff;
+    transition: all .5s;
+}
+.card3:hover .card3-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all .5s;
+}
+
+
+
+
+
+
+.card4{
+    margin-left: 90px;
+    margin-top: 200px   ;
+    width: 380px;
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://i.ytimg.com/vi/-BIP2dPqsOI/maxresdefault.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+    transition: all .5s;
+}
+
+.card4-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card4-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all .5s;
+    display: block;
+    color: transparent;
+    
+}
+.card4 h1{
+    text-align: center;
+    color: transparent;
+    transition: all .5s;
+}
+
+.card4-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card4:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),url(https://z4car.com/wp-content/uploads/2019/05/rolls-royce-wraith-eagle-viii-3.jpg);
+    background-repeat:no-repeat;
+    block-size: cover;
+    background-position: center;
+}
+.card4:hover .card4-text p{
+    color: #fff;
+    transition: all .3s;
+    display: block;
+}
+.card4:hover h1{
+    display: block;
+    color: #fff;
+    transition: all .5s;
+}
+.card4:hover .card4-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all .5s;
+}
+
+
+
+
+
+
